@@ -1,0 +1,13 @@
+<svg width="74" height="86" viewBox="0 0 74 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .echo { stroke: #7b857f; }
+    .fg { fill: #141a17; }
+    @media (prefers-color-scheme: dark) {
+      .echo { stroke: #6d8b7e; }
+      .fg { fill: #f3f0ea; }
+    }
+  </style>
+  <path class="echo" d="M 11 11 H 29 V 17 H 35 V 29 H 41 V 41 H 47 V 53 H 53 V 11 H 71 V 83 H 53 V 77 H 47 V 65 H 41 V 53 H 35 V 41 H 29 V 83 H 11 V 11 Z" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10"/>
+  <path class="echo" d="M 6.5 6.5 H 24.5 V 12.5 H 30.5 V 24.5 H 36.5 V 36.5 H 42.5 V 48.5 H 48.5 V 6.5 H 66.5 V 78.5 H 48.5 V 72.5 H 42.5 V 60.5 H 36.5 V 48.5 H 30.5 V 36.5 H 24.5 V 78.5 H 6.5 V 6.5 Z" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10"/>
+  <path class="fg" d="M 2 2 H 20 V 8 H 26 V 20 H 32 V 32 H 38 V 44 H 44 V 2 H 62 V 74 H 44 V 68 H 38 V 56 H 32 V 44 H 26 V 32 H 20 V 74 H 2 V 2 Z"/>
+</svg>
